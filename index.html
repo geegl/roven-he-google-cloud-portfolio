@@ -438,205 +438,145 @@ html, body {
   justify-content: space-between; align-items: center; gap: 24px; text-align: left;
 }
 
-/* ===== INTERACTIVE GOOGLE CLOUD EXECUTIVE WEB SHELL ===== */
-html, body {
-  margin: 0; padding: 0; width: 100%; height: 100%;
-  background: #050608; color: #F2F3F5; overflow: hidden;
+/* ========== P10 GOOGLE ANTIGRAVITY (DARK · OPUS AUDITED) ========== */
+.p10ag-slide { width: 1920px; height: 1080px; box-sizing: border-box; padding: 52px 72px 44px; background: #0A0B0D; color: #F2F3F5; display: flex; flex-direction: column; overflow: hidden; }
+.p10ag-top { margin-top: 26px; display: flex; justify-content: space-between; align-items: flex-end; gap: 48px; }
+.p10ag-title { margin: 0; font-size: 56px; line-height: 1.04; font-weight: 600; letter-spacing: -0.025em; color: #F2F3F5; }
+.p10ag-lede { margin: 14px 0 0; max-width: 960px; font-size: 18px; line-height: 1.5; color: #8A919C; }
+.p10ag-body {
+  flex: 1; margin-top: 34px; display: grid; grid-template-columns: 580px 1fr; column-gap: 64px;
+  min-height: 0; align-items: stretch;
 }
-.top-progress {
-  position: fixed; left: 0; top: 0; right: 0; height: 2px; z-index: 60;
-  background: rgba(255, 255, 255, 0.06);
+.p10ag-panel {
+  border-top: 2px solid #4285F4; border-bottom: 1px solid #262A31;
+  background: linear-gradient(180deg, rgba(20, 22, 26, 0.88) 0%, rgba(12, 13, 16, 0.92) 100%);
+  padding: 28px 30px 22px; display: flex; flex-direction: column; justify-content: space-between;
 }
-.top-progress-fill {
-  height: 100%; width: 9.09%; background: #4285F4;
-  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-  box-shadow: 0 0 12px rgba(66, 133, 244, 0.72);
+.p10ag-brand { display: flex; align-items: center; gap: 14px; padding-bottom: 20px; border-bottom: 1px solid #262A31; }
+.p10ag-logo {
+  width: 44px; height: 44px; border-radius: 8px; border: 1px solid #262A31; background: #0A0B0D;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0; padding: 7px;
 }
-.deck-viewport {
-  position: fixed; inset: 2px 0 56px 0;
-  background: #050608; overflow: hidden;
+.p10ag-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.p10ag-brand-name { font-size: 20px; font-weight: 600; color: #F2F3F5; letter-spacing: -0.01em; }
+.p10ag-brand-sub { font-size: 11px; color: #8A919C; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 3px; }
+
+.p10ag-metrics { display: flex; flex-direction: column; flex: 1; justify-content: space-evenly; padding: 10px 0; }
+.p10ag-mrow {
+  display: grid; grid-template-columns: 200px 1fr; align-items: baseline; gap: 18px;
+  padding: 16px 0; border-bottom: 1px solid #1E2229;
 }
-.deck-stage {
-  position: absolute; left: 50%; top: 50%;
-  width: 1920px; height: 1080px;
-  transform-origin: center center;
-  box-shadow: 0 28px 96px rgba(0, 0, 0, 0.78);
-  border: 1px solid #1E2229;
+.p10ag-mrow:last-child { border-bottom: 0; }
+.p10ag-mval {
+  font-size: 40px; line-height: 1; font-weight: 600; letter-spacing: -0.025em;
+  color: #F2F3F5; font-variant-numeric: tabular-nums; white-space: nowrap;
 }
-.deck-stage > .slide {
-  position: absolute; inset: 0;
-  opacity: 0; pointer-events: none;
-  transform: translateY(10px);
-  transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
-  page-break-after: auto; break-after: auto;
-}
-.deck-stage > .slide.active {
-  opacity: 1; pointer-events: auto; transform: translateY(0);
-}
-.sys-card, .p8-card, .quote-card, .tl-item, .kpi-mini, .sub-pill, .p5-exec-card {
-  transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
-}
-.dark .p8-card:hover, .dark .quote-card:hover, .dark .tl-item:hover {
-  border-color: #4285F4; transform: translateY(-2px);
-}
-.light .sys-card:hover, .light .p5-exec-card:hover {
-  border-color: #1A73E8; transform: translateY(-2px);
+.p10ag-mval.accent { color: #4285F4; }
+.p10ag-mlbl { font-size: 15px; line-height: 1.4; color: #C9CDD4; font-weight: 500; }
+.p10ag-msub { font-size: 12.5px; line-height: 1.4; color: #8A919C; margin-top: 3px; }
+.p10ag-note {
+  padding-top: 14px; border-top: 1px solid #262A31;
+  font-size: 11.5px; line-height: 1.5; color: #5C626B; letter-spacing: 0.02em;
 }
 
+.p10ag-rows { display: flex; flex-direction: column; justify-content: space-between; border-top: 1px solid #262A31; }
+.p10ag-row {
+  flex: 1; display: flex; flex-direction: column; justify-content: center;
+  padding: 22px 0; border-bottom: 1px solid #262A31;
+}
+.p10ag-obj {
+  display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px;
+}
+.p10ag-idx {
+  font-size: 12px; font-weight: 600; color: #4285F4; letter-spacing: 0.14em; flex-shrink: 0;
+}
+.p10ag-q { font-size: 24px; font-weight: 600; color: #F2F3F5; letter-spacing: -0.015em; line-height: 1.2; }
+.p10ag-pair { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; }
+.p10ag-col-k {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #5C626B; margin-bottom: 6px;
+}
+.p10ag-col-k.closes { color: #4285F4; }
+.p10ag-col-v { font-size: 15.5px; line-height: 1.5; color: #C9CDD4; }
+.p10ag-col-v strong { color: #F2F3F5; font-weight: 600; }
+
+.p10ag-foot {
+  margin-top: 26px; padding-top: 16px; border-top: 1px solid #262A31;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 36px;
+}
+
+
+/* ===== INTERACTIVE GOOGLE CLOUD EXECUTIVE WEB SHELL (12 SLIDES) ===== */
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #050608; color: #F2F3F5; overflow: hidden; }
+.top-progress { position: fixed; left: 0; top: 0; right: 0; height: 2px; z-index: 60; background: rgba(255, 255, 255, 0.06); }
+.top-progress-fill { height: 100%; width: 8.33%; background: #4285F4; transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1); box-shadow: 0 0 12px rgba(66, 133, 244, 0.72); }
+.deck-viewport { position: fixed; inset: 2px 0 56px 0; background: #050608; overflow: hidden; }
+.deck-stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; box-shadow: 0 28px 96px rgba(0, 0, 0, 0.78); border: 1px solid #1E2229; }
+.deck-stage > .slide { position: absolute; inset: 0; opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), transform 0.36s cubic-bezier(0.22, 1, 0.36, 1); page-break-after: auto; break-after: auto; }
+.deck-stage > .slide.active { opacity: 1; pointer-events: auto; transform: translateY(0); }
+.sys-card, .p8-card, .quote-card, .tl-item, .kpi-mini, .sub-pill, .p5-exec-card { transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease; }
+.dark .p8-card:hover, .dark .quote-card:hover, .dark .tl-item:hover { border-color: #4285F4; transform: translateY(-2px); }
+.light .sys-card:hover, .light .p5-exec-card:hover { border-color: #1A73E8; transform: translateY(-2px); }
 .p1-chart-interactive { position: relative; }
 .bar-col { cursor: pointer; }
-.bar-stem {
-  transform-box: fill-box; transform-origin: bottom center;
-  transition: fill 0.16s ease, opacity 0.2s ease;
-}
-.slide.active .bar-stem {
-  animation: barRise 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
-  animation-delay: var(--d, 0ms);
-}
-@keyframes barRise {
-  from { transform: scaleY(0.02); opacity: 0.25; }
-  to { transform: scaleY(1); opacity: 1; }
-}
+.bar-stem { transform-box: fill-box; transform-origin: bottom center; transition: fill 0.16s ease, opacity 0.2s ease; }
+.slide.active .bar-stem { animation: barRise 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards; animation-delay: var(--d, 0ms); }
+@keyframes barRise { from { transform: scaleY(0.02); opacity: 0.25; } to { transform: scaleY(1); opacity: 1; } }
 .bar-col:hover .bar-stem { fill: #8AB4F8 !important; filter: drop-shadow(0 0 6px rgba(66,133,244,0.8)); }
 .bar-col:hover .bar-dot { opacity: 1 !important; }
-.chart-tip {
-  position: absolute; pointer-events: none; opacity: 0; z-index: 20;
-  background: rgba(10, 11, 13, 0.96); border: 1px solid #4285F4; border-radius: 4px;
-  padding: 8px 12px; font-size: 12px; color: #F2F3F5; white-space: nowrap;
-  transform: translate(-50%, -115%); transition: opacity 0.14s ease;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
-}
+.chart-tip { position: absolute; pointer-events: none; opacity: 0; z-index: 20; background: rgba(10, 11, 13, 0.96); border: 1px solid #4285F4; border-radius: 4px; padding: 8px 12px; font-size: 12px; color: #F2F3F5; white-space: nowrap; transform: translate(-50%, -115%); transition: opacity 0.14s ease; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55); }
 .chart-tip.show { opacity: 1; }
-
 .inline-player { position: relative; cursor: pointer; background: #000000 !important; }
 .inline-video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000000; }
-.inline-play-overlay {
-  position: absolute; inset: 0; z-index: 4;
-  display: flex; align-items: flex-end; justify-content: flex-end;
-  padding: 20px 24px;
-  background: linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.48) 100%);
-  transition: opacity 0.25s ease;
-}
-.inline-player.playing .inline-play-overlay,
-.inline-player.playing #rovenHeroCap { opacity: 0; pointer-events: none; }
-.inline-play-pill {
-  display: inline-flex; align-items: center; gap: 11px;
-  padding: 12px 20px; border-radius: 3px;
-  background: rgba(10, 11, 13, 0.88); backdrop-filter: blur(8px);
-  border: 1px solid rgba(66, 133, 244, 0.78); color: #F2F3F5;
-  font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
-  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease, color 0.18s ease;
-}
-.inline-player:hover .inline-play-pill {
-  background: #1A73E8; border-color: #4285F4; color: #FFFFFF; transform: scale(1.02);
-}
-.inline-play-tri {
-  width: 0; height: 0; display: inline-block;
-  border-top: 6px solid transparent; border-bottom: 6px solid transparent;
-  border-left: 10px solid #4285F4;
-  transition: border-left-color 0.18s ease;
-}
+.inline-play-overlay { position: absolute; inset: 0; z-index: 4; display: flex; align-items: flex-end; justify-content: flex-end; padding: 20px 24px; background: linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.48) 100%); transition: opacity 0.25s ease; }
+.inline-player.playing .inline-play-overlay, .inline-player.playing #rovenHeroCap { opacity: 0; pointer-events: none; }
+.inline-play-pill { display: inline-flex; align-items: center; gap: 11px; padding: 12px 20px; border-radius: 3px; background: rgba(10, 11, 13, 0.88); backdrop-filter: blur(8px); border: 1px solid rgba(66, 133, 244, 0.78); color: #F2F3F5; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease, color 0.18s ease; }
+.inline-player:hover .inline-play-pill { background: #1A73E8; border-color: #4285F4; color: #FFFFFF; transform: scale(1.02); }
+.inline-play-tri { width: 0; height: 0; display: inline-block; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 10px solid #4285F4; transition: border-left-color 0.18s ease; }
 .inline-player:hover .inline-play-tri { border-left-color: #FFFFFF; }
 .tc-jump { cursor: pointer; transition: border-color 0.18s ease, transform 0.18s ease; }
 .tc-jump:hover { border-color: #4285F4 !important; transform: translateY(-2px); }
 .tc-jump.tc-active { border-color: #4285F4 !important; box-shadow: 0 0 0 1px #4285F4; }
-.tc-jump::after {
-  content: "▶"; position: absolute; right: 10px; top: 8px;
-  font-size: 10px; color: #8AB4F8; background: rgba(10,11,13,0.82);
-  padding: 3px 6px; border-radius: 2px; opacity: 0; transition: opacity 0.16s ease;
-}
+.tc-jump::after { content: "▶"; position: absolute; right: 10px; top: 8px; font-size: 10px; color: #8AB4F8; background: rgba(10,11,13,0.82); padding: 3px 6px; border-radius: 2px; opacity: 0; transition: opacity 0.16s ease; }
 .tc-jump:hover::after, .tc-jump.tc-active::after { opacity: 1; }
-
 .zoomable { cursor: zoom-in; transition: opacity 0.16s ease; }
 .zoomable:hover { opacity: 0.92; }
-
 body.scroll-mode { overflow-y: auto; height: auto; }
 body.scroll-mode .deck-viewport { position: relative; inset: auto; display: block; padding: 20px 16px 84px; overflow: visible; }
-body.scroll-mode .deck-stage {
-  position: relative; left: auto; top: auto; width: 100%; height: auto; transform: none !important;
-  box-shadow: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 24px;
-}
-body.scroll-mode .slide-wrap {
-  width: 100%; max-width: 1280px; aspect-ratio: 16 / 9; position: relative; overflow: hidden; border: 1px solid #262A31;
-}
-body.scroll-mode .slide-wrap > .slide {
-  position: absolute; left: 0; top: 0; opacity: 1; pointer-events: auto; transform: none; transform-origin: top left;
-}
-
-.ctrl-bar {
-  position: fixed; left: 0; right: 0; bottom: 0; height: 56px; z-index: 50;
-  background: rgba(10, 11, 13, 0.96); backdrop-filter: blur(10px);
-  border-top: 1px solid #1E2229;
-  padding: 0 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px;
-  font-size: 12px; color: #8A919C;
-}
+body.scroll-mode .deck-stage { position: relative; left: auto; top: auto; width: 100%; height: auto; transform: none !important; box-shadow: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+body.scroll-mode .slide-wrap { width: 100%; max-width: 1280px; aspect-ratio: 16 / 9; position: relative; overflow: hidden; border: 1px solid #262A31; }
+body.scroll-mode .slide-wrap > .slide { position: absolute; left: 0; top: 0; opacity: 1; pointer-events: auto; transform: none; transform-origin: top left; }
+.ctrl-bar { position: fixed; left: 0; right: 0; bottom: 0; height: 56px; z-index: 50; background: rgba(10, 11, 13, 0.96); backdrop-filter: blur(10px); border-top: 1px solid #1E2229; padding: 0 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px; font-size: 12px; color: #8A919C; }
 .ctrl-group { display: flex; align-items: center; gap: 8px; }
-.ctrl-btn {
-  background: #14161A; color: #F2F3F5; border: 1px solid #262A31; border-radius: 3px;
-  padding: 7px 12px; cursor: pointer; font-size: 11.5px; letter-spacing: 0.06em;
-  text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
-  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
-}
+.ctrl-btn { background: #14161A; color: #F2F3F5; border: 1px solid #262A31; border-radius: 3px; padding: 7px 12px; cursor: pointer; font-size: 11.5px; letter-spacing: 0.06em; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease; }
 .ctrl-btn:hover { border-color: #4285F4; color: #FFFFFF; }
 .ctrl-btn.primary { border-color: #4285F4; background: rgba(26, 115, 232, 0.22); color: #8AB4F8; font-weight: 600; }
 .ctrl-btn.primary:hover { background: #1A73E8; color: #FFFFFF; }
 .ctrl-idx { color: #F2F3F5; font-weight: 600; min-width: 56px; text-align: center; letter-spacing: 0.1em; }
 .ctrl-dots { display: flex; gap: 5px; align-items: center; margin: 0 6px; }
-.ctrl-dot {
-  width: 7px; height: 7px; border-radius: 1px; background: #262A31; cursor: pointer; border: 0; padding: 0;
-  transition: width 0.2s ease, background 0.2s ease;
-}
+.ctrl-dot { width: 7px; height: 7px; border-radius: 1px; background: #262A31; cursor: pointer; border: 0; padding: 0; transition: width 0.2s ease, background 0.2s ease; }
 .ctrl-dot:hover { background: #5C626B; }
 .ctrl-dot.active { background: #4285F4; width: 18px; }
-
-.overlay-modal {
-  position: fixed; inset: 0; z-index: 100;
-  background: rgba(5, 6, 8, 0.94); backdrop-filter: blur(12px);
-  display: none; flex-direction: column; align-items: center; justify-content: center;
-  padding: 36px 48px;
-}
+.overlay-modal { position: fixed; inset: 0; z-index: 100; background: rgba(5, 6, 8, 0.94); backdrop-filter: blur(12px); display: none; flex-direction: column; align-items: center; justify-content: center; padding: 36px 48px; }
 .overlay-modal.open { display: flex; }
 .grid-shell { width: 100%; max-width: 1180px; }
-.grid-hd {
-  display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px;
-  font-size: 12px; color: #8A919C; letter-spacing: 0.1em;
-}
+.grid-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; font-size: 12px; color: #8A919C; letter-spacing: 0.1em; }
 .grid-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.grid-item {
-  text-align: left; padding: 20px 22px; border: 1px solid #262A31; background: #14161A;
-  border-radius: 4px; cursor: pointer; color: #F2F3F5;
-  transition: border-color 0.16s ease, transform 0.16s ease, background 0.16s ease;
-}
+.grid-item { text-align: left; padding: 20px 22px; border: 1px solid #262A31; background: #14161A; border-radius: 4px; cursor: pointer; color: #F2F3F5; transition: border-color 0.16s ease, transform 0.16s ease, background 0.16s ease; }
 .grid-item:hover { border-color: #4285F4; background: rgba(26, 115, 232, 0.14); transform: translateY(-2px); }
 .grid-item.cur { border-color: #4285F4; box-shadow: inset 3px 0 0 #4285F4; }
 .grid-num { font-size: 11px; color: #8AB4F8; font-weight: 600; letter-spacing: 0.1em; }
 .grid-title { font-size: 15px; font-weight: 600; color: #F2F3F5; margin-top: 8px; line-height: 1.4; }
-
-.lightbox-img {
-  max-width: 90vw; max-height: 82vh; object-fit: contain;
-  border: 1px solid #262A31; box-shadow: 0 24px 80px rgba(0,0,0,0.8); display: block;
-}
+.lightbox-img { max-width: 90vw; max-height: 82vh; object-fit: contain; border: 1px solid #262A31; box-shadow: 0 24px 80px rgba(0,0,0,0.8); display: block; }
 .lightbox-cap { margin-top: 14px; font-size: 12px; color: #8A919C; letter-spacing: 0.08em; text-align: center; }
-.toast {
-  position: fixed; left: 50%; bottom: 72px; z-index: 120;
-  transform: translate(-50%, 10px); opacity: 0; pointer-events: none;
-  background: #14161A; border: 1px solid #4285F4; color: #F2F3F5;
-  padding: 9px 18px; border-radius: 4px; font-size: 12px; letter-spacing: 0.08em;
-  transition: opacity 0.2s ease, transform 0.2s ease;
-}
+.toast { position: fixed; left: 50%; bottom: 72px; z-index: 120; transform: translate(-50%, 10px); opacity: 0; pointer-events: none; background: #14161A; border: 1px solid #4285F4; color: #F2F3F5; padding: 9px 18px; border-radius: 4px; font-size: 12px; letter-spacing: 0.08em; transition: opacity 0.2s ease, transform 0.2s ease; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
-@media (max-width: 900px) {
-  .ctrl-dots, .hide-sm { display: none; }
-  .ctrl-bar { padding: 0 12px; }
-  .grid-cards { grid-template-columns: repeat(2, 1fr); }
-}
+@media (max-width: 900px) { .ctrl-dots, .hide-sm { display: none; } .ctrl-bar { padding: 0 12px; } .grid-cards { grid-template-columns: repeat(2, 1fr); } }
 
 </style>
 </head>
 <body>
-
 <div class="top-progress"><div class="top-progress-fill" id="topProgress"></div></div>
-
 <div class="deck-viewport" id="viewport">
   <div class="deck-stage" id="stage">
 
@@ -644,7 +584,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P01: COVER (DARK) ==================== -->
 <section class="slide dark">
   <div class="hdr mono">
-    <span><span class="idx">01</span> / 11 · SELECTED EXECUTIVE PORTFOLIO</span>
+    <span><span class="idx">01</span> / 12 · SELECTED EXECUTIVE PORTFOLIO</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -683,7 +623,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P02: AI CREATIVE INDUSTRIALISATION (LIGHT) ==================== -->
 <section class="slide light">
   <div class="hdr mono">
-    <span><span class="idx">02</span> / 11 · AI CREATIVE INDUSTRIALISATION</span>
+    <span><span class="idx">02</span> / 12 · AI CREATIVE INDUSTRIALISATION</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -728,7 +668,7 @@ body.scroll-mode .slide-wrap > .slide {
 
   <div class="p3-right">
     <div class="hdr mono">
-      <span><span class="idx">03</span> / 11 · AI-NATIVE GLOBAL GTM</span>
+      <span><span class="idx">03</span> / 12 · AI-NATIVE GLOBAL GTM</span>
       <span>ROVEN HE · PORTFOLIO 2026</span>
     </div>
 
@@ -765,7 +705,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P04: GEO DUAL-MODEL PROOF (DARK) ==================== -->
 <section class="slide dark">
   <div class="hdr mono">
-    <span><span class="idx">04</span> / 11 · GENERATIVE ENGINE OPTIMISATION (GEO)</span>
+    <span><span class="idx">04</span> / 12 · GENERATIVE ENGINE OPTIMISATION (GEO)</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -845,7 +785,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P05: PLATFORM & INDUSTRY ENDORSEMENT (LIGHT) ==================== -->
 <section class="slide light">
   <div class="hdr mono">
-    <span><span class="idx">05</span> / 11 · PLATFORM &amp; INDUSTRY ENDORSEMENT</span>
+    <span><span class="idx">05</span> / 12 · PLATFORM &amp; INDUSTRY ENDORSEMENT</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -890,7 +830,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P06: GLOBAL LAUNCH PROOF (LIGHT) ==================== -->
 <section class="slide light">
   <div class="hdr mono">
-    <span><span class="idx">06</span> / 11 · GLOBAL MARKET LAUNCH EXECUTION</span>
+    <span><span class="idx">06</span> / 12 · GLOBAL MARKET LAUNCH EXECUTION</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -948,7 +888,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P07: 3 PRODUCTION MULTI-AGENT SYSTEMS (LIGHT) ==================== -->
 <section class="slide light">
   <div class="hdr mono">
-    <span><span class="idx">07</span> / 11 · PRODUCTION MULTI-AGENT SYSTEMS</span>
+    <span><span class="idx">07</span> / 12 · PRODUCTION MULTI-AGENT SYSTEMS</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -1077,7 +1017,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P08: LIVE PRODUCTION UI EVIDENCE (LIGHT) ==================== -->
 <section class="slide light">
   <div class="hdr mono">
-    <span><span class="idx">08</span> / 11 · PRODUCTION INTERFACES (SANITISED)</span>
+    <span><span class="idx">08</span> / 12 · PRODUCTION INTERFACES (SANITISED)</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -1123,7 +1063,7 @@ body.scroll-mode .slide-wrap > .slide {
 <!-- ==================== P09: VERIFIED AI-NATIVE INTENSITY (DARK) ==================== -->
 <section class="slide dark">
   <div class="hdr mono">
-    <span><span class="idx">09</span> / 11 · VERIFIED AI INTENSITY &amp; 4-YEAR TRAJECTORY</span>
+    <span><span class="idx">09</span> / 12 · VERIFIED AI INTENSITY &amp; 4-YEAR TRAJECTORY</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -1231,10 +1171,133 @@ body.scroll-mode .slide-wrap > .slide {
   </div>
 </section>
 
-<!-- ==================== P10: GOOGLE FLOW STUDIO COMMERCIAL SHOWCASE (DARK) ==================== -->
+<!-- ==================== P10: GOOGLE ANTIGRAVITY (DARK · OPUS AUDITED) ==================== -->
+<section class="slide dark p10ag-slide">
+  <div class="hdr mono">
+    <span><span class="idx">10</span> / 12 · GOOGLE ANTIGRAVITY · AGENTIC OPERATIONS, IN PRODUCTION</span>
+    <span>ROVEN HE · PORTFOLIO 2026</span>
+  </div>
+
+  <div class="p10ag-top">
+    <div>
+      <h2 class="p10ag-title">The workload I'll sell, I already run.</h2>
+      <p class="p10ag-lede">13.44B tokens in 30 days across three daily workflows, orchestrated inside Google Antigravity — the exact path Hong Kong enterprises need from pilot to governed production on Vertex AI.</p>
+    </div>
+    <div class="mono" style="font-size:11.5px;color:#8A919C;letter-spacing:0.12em;white-space:nowrap;padding-bottom:6px;">ENTERPRISE GTM · BUYER TRANSLATION</div>
+  </div>
+
+  <div class="p10ag-body">
+    <!-- Left: Clean Executive Data Panel (No Screenshots, Zero NDA/Tier Risk) -->
+    <div class="p10ag-panel">
+      <div class="p10ag-brand">
+        <div class="p10ag-logo"><img src="assets/antigravity_logo.svg" alt="Google Antigravity"></div>
+        <div>
+          <div class="p10ag-brand-name">Google Antigravity</div>
+          <div class="p10ag-brand-sub mono">INDEPENDENT PRACTITIONER · 30D TELEMETRY</div>
+        </div>
+      </div>
+
+      <div class="p10ag-metrics">
+        <div class="p10ag-mrow">
+          <div class="p10ag-mval accent mono">13.44B</div>
+          <div>
+            <div class="p10ag-mlbl">Tokens orchestrated · 30 days</div>
+            <div class="p10ag-msub">Window: 2026-11-12 → 2026-12-11</div>
+          </div>
+        </div>
+        <div class="p10ag-mrow">
+          <div class="p10ag-mval mono">US$7,036</div>
+          <div>
+            <div class="p10ag-mlbl">Est. API-equivalent · same window</div>
+            <div class="p10ag-msub">Third-party list-price meter, not spend</div>
+          </div>
+        </div>
+        <div class="p10ag-mrow">
+          <div class="p10ag-mval mono">≈448M</div>
+          <div>
+            <div class="p10ag-mlbl">Tokens / day · 30-day average</div>
+            <div class="p10ag-msub">Sustained daily execution, not one-off tests</div>
+          </div>
+        </div>
+        <div class="p10ag-mrow">
+          <div class="p10ag-mval mono">3</div>
+          <div>
+            <div class="p10ag-mlbl">Workflows running daily</div>
+            <div class="p10ag-msub">MCP ops · Browser automation · Multimodal builds</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p10ag-note mono">
+        SOURCE: TOKENRANK FROZEN SNAPSHOT 2026-12-11. PERSONAL SANDBOX ONLY · SANITISED DATA · ZERO CLIENT OR EMPLOYER DATA.
+      </div>
+    </div>
+
+    <!-- Right: Hairline-Ruled Enterprise Buyer-Translation Rows -->
+    <div class="p10ag-rows">
+      <div class="p10ag-row">
+        <div class="p10ag-obj">
+          <span class="p10ag-idx mono">01</span>
+          <div class="p10ag-q">“What does this cost at scale?”</div>
+        </div>
+        <div class="p10ag-pair">
+          <div>
+            <div class="p10ag-col-k mono">HANDS-ON PROOF</div>
+            <div class="p10ag-col-v">13.44B tokens in 30 days, metered daily with list-price API value tracked to the dollar across multi-step agent runs.</div>
+          </div>
+          <div>
+            <div class="p10ag-col-k closes mono">HOW IT CLOSES ENTERPRISE DEALS</div>
+            <div class="p10ag-col-v"><strong>Credible consumption forecasts</strong> built from real workload patterns — sizing Vertex AI commits and Provisioned Throughput with a CFO-ready case.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p10ag-row">
+        <div class="p10ag-obj">
+          <span class="p10ag-idx mono">02</span>
+          <div class="p10ag-q">“No agent touches our data or systems.”</div>
+        </div>
+        <div class="p10ag-pair">
+          <div>
+            <div class="p10ag-col-k mono">HANDS-ON PROOF</div>
+            <div class="p10ag-col-v">Deterministic audit gates, sanitised data only, human sign-off before external writes, and scoped MCP toolchains across workspaces.</div>
+          </div>
+          <div>
+            <div class="p10ag-col-k closes mono">HOW IT CLOSES ENTERPRISE DEALS</div>
+            <div class="p10ag-col-v">Maps directly onto <strong>Vertex AI enterprise guardrails</strong> (IAM, VPC Service Controls, audit logging), clearing Hong Kong security reviews earlier.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p10ag-row">
+        <div class="p10ag-obj">
+          <span class="p10ag-idx mono">03</span>
+          <div class="p10ag-q">“Our pilots stall before adoption.”</div>
+        </div>
+        <div class="p10ag-pair">
+          <div>
+            <div class="p10ag-col-k mono">HANDS-ON PROOF</div>
+            <div class="p10ag-col-v">Three workflows run daily end to end — including orchestrating the P11 Google Flow (Veo 3.1) commercial and this portfolio build.</div>
+          </div>
+          <div>
+            <div class="p10ag-col-k closes mono">HOW IT CLOSES ENTERPRISE DEALS</div>
+            <div class="p10ag-col-v"><strong>Arrives at the CE handoff with a working prototype</strong> on the buyer's use case, landing Gemini Enterprise for business teams and Vertex AI for builders.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="p10ag-foot">
+    <p class="p10hw-econ"><span class="p10hw-econ-k">Governance Bridge</span>Personal sandbox, sanitised data, human sign-off on external writes — <span class="p10hw-econ-s">the exact governance discipline I sell on Vertex AI.</span></p>
+    <span class="p10hw-spec" style="color:#4285F4;">ANTIGRAVITY → VERTEX AI · GEMINI ENTERPRISE</span>
+  </div>
+</section>
+
+<!-- ==================== P11: GOOGLE FLOW STUDIO COMMERCIAL SHOWCASE (DARK) ==================== -->
 <section class="slide dark p10hw-slide">
   <div class="hdr mono">
-    <span><span class="idx">10</span> / 11 · COMMERCIAL FILM · GOOGLE FLOW (NANO BANANA 3 + VEO 3.1)</span>
+    <span><span class="idx">11</span> / 12 · COMMERCIAL FILM · GOOGLE FLOW (NANO BANANA 3 + VEO 3.1)</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -1280,7 +1343,7 @@ body.scroll-mode .slide-wrap > .slide {
 
       <dl class="p10hw-credits">
         <div class="p10hw-credit"><dt>Direction</dt><dd>Roven He · concept, keyframe art direction, edit</dd></div>
-        <div class="p10hw-credit"><dt>Pipeline</dt><dd>Nano Banana 3 (keyframes) → Veo 3.1 (5 motion shots)</dd></div>
+        <div class="p10hw-credit"><dt>Pipeline</dt><dd>Antigravity → Nano Banana 3 → Veo 3.1 (5 shots)</dd></div>
         <div class="p10hw-credit"><dt>Sound</dt><dd>Veo 3.1 native synced foley (-17 LUFS broadcast mix)</dd></div>
       </dl>
 
@@ -1303,7 +1366,7 @@ body.scroll-mode .slide-wrap > .slide {
   </div>
 </section>
 
-<!-- ==================== P11: BACK COVER — LIVE SANDBOX DEMOS & ECOSYSTEM (DARK) ==================== -->
+<!-- ==================== P12: BACK COVER — LIVE SANDBOX DEMOS & ECOSYSTEM (DARK) ==================== -->
 <section class="slide dark">
   <div class="p8-bg"><svg viewBox="0 0 1920 420" width="1920" height="420" xmlns="http://www.w3.org/2000/svg" style="opacity:0.22;">
       <polyline fill="none" stroke="#4285F4" stroke-width="2" points="96.0,350.3 155.6,324.2 215.2,280.8 274.8,287.6 334.3,262.7 393.9,275.7 453.5,307.6 513.1,317.7 572.7,308.0 632.3,306.1 691.9,275.7 751.4,293.0 811.0,348.4 870.6,283.3 930.2,297.6 989.8,224.3 1049.4,207.2 1109.0,243.2 1168.6,123.6 1228.1,129.7 1287.7,181.8 1347.3,120.5 1406.9,251.3 1466.5,302.8 1526.1,306.8 1585.7,376.6 1645.2,379.7 1704.8,335.8 1764.4,90.5 1824.0,37.0"/>
@@ -1311,7 +1374,7 @@ body.scroll-mode .slide-wrap > .slide {
     </svg></div>
 
   <div class="hdr mono" style="position:relative;z-index:1;">
-    <span><span class="idx">11</span> / 11 · LIVE VERIFICATION &amp; GLOBAL ECOSYSTEM EXECUTION</span>
+    <span><span class="idx">12</span> / 12 · LIVE VERIFICATION &amp; GLOBAL ECOSYSTEM EXECUTION</span>
     <span>ROVEN HE · PORTFOLIO 2026</span>
   </div>
 
@@ -1339,7 +1402,7 @@ body.scroll-mode .slide-wrap > .slide {
       <div class="p8-card" style="padding:22px 22px;border-color:#1A73E8;">
         <div class="mono" style="font-size:12px;color:#1A73E8;font-weight:600;">LIVE DEMO 04 · NANO BANANA</div>
         <div class="h3" style="margin-top:9px;font-size:21px;color:#F2F3F5;">Nano Banana 3 Studio</div>
-        <div style="margin-top:9px;font-size:14.5px;color:#8A919C;line-height:1.5;">End-to-end walkthrough of Nano Banana 3 localisation (P09) and 2K keyframe-to-Veo 3.1 commercial production (P10)</div>
+        <div style="margin-top:9px;font-size:14.5px;color:#8A919C;line-height:1.5;">Live walkthrough of Google Antigravity workflows (P10), Nano Banana 3 localisation (P09) &amp; Veo 3.1 production (P11)</div>
       </div>
     </div>
 
@@ -1372,7 +1435,7 @@ body.scroll-mode .slide-wrap > .slide {
 
   <div class="ctrl-group">
     <button class="ctrl-btn mono" onclick="go(-1)">← Prev</button>
-    <span class="ctrl-idx" id="counter">01 / 11</span>
+    <span class="ctrl-idx" id="counter">01 / 12</span>
     <button class="ctrl-btn mono" onclick="go(1)">Next →</button>
     <div class="ctrl-dots" id="dots"></div>
   </div>
@@ -1390,7 +1453,7 @@ body.scroll-mode .slide-wrap > .slide {
 <div class="overlay-modal" id="gridModal" onclick="if(event.target===this)toggleGrid(false)">
   <div class="grid-shell">
     <div class="grid-hd mono">
-      <span>PORTFOLIO INDEX · 11 SLIDES · CLICK ANY SLIDE TO JUMP</span>
+      <span>PORTFOLIO INDEX · 12 SLIDES · CLICK ANY SLIDE TO JUMP</span>
       <button class="ctrl-btn mono" onclick="toggleGrid(false)">ESC · CLOSE ✕</button>
     </div>
     <div class="grid-cards" id="gridCards">
@@ -1403,8 +1466,9 @@ body.scroll-mode .slide-wrap > .slide {
       <button class="grid-item" onclick="jumpFromGrid(6)"><div class="grid-num mono">07 · PRODUCTION SYSTEMS</div><div class="grid-title">Three Live Multi-Agent Commercialisation Systems</div></button>
       <button class="grid-item" onclick="jumpFromGrid(7)"><div class="grid-num mono">08 · LIVE INTERFACES</div><div class="grid-title">AI Ops Briefing &amp; 24×7 PLG Console (Sanitised)</div></button>
       <button class="grid-item" onclick="jumpFromGrid(8)"><div class="grid-num mono">09 · AI INTENSITY</div><div class="grid-title">302.6B Lifetime Tokens · Nano Banana EN Ledger</div></button>
-      <button class="grid-item" onclick="jumpFromGrid(9)"><div class="grid-num mono">10 · GOOGLE FLOW FILM</div><div class="grid-title">Crafted in morning light · Playable 1080p Veo 3.1 ▶</div></button>
-      <button class="grid-item" onclick="jumpFromGrid(10)"><div class="grid-num mono">11 · LIVE SANDBOX</div><div class="grid-title">Live Sandbox Demos &amp; Persom.ai Official Ambassador</div></button>
+      <button class="grid-item" onclick="jumpFromGrid(9)"><div class="grid-num mono">10 · GOOGLE ANTIGRAVITY</div><div class="grid-title">The workload I'll sell, I already run · 13.44B (30d)</div></button>
+      <button class="grid-item" onclick="jumpFromGrid(10)"><div class="grid-num mono">11 · GOOGLE FLOW FILM</div><div class="grid-title">Crafted in morning light · Playable 1080p Veo 3.1 ▶</div></button>
+      <button class="grid-item" onclick="jumpFromGrid(11)"><div class="grid-num mono">12 · LIVE SANDBOX</div><div class="grid-title">Live Sandbox Demos &amp; Persom.ai Official Ambassador</div></button>
     </div>
   </div>
 </div>
@@ -1428,7 +1492,7 @@ const gridItems = Array.from(document.querySelectorAll('.grid-item'));
 const rovenVideo = document.getElementById('rovenInlineVideo');
 const rovenBox = document.getElementById('rovenPlayerBox');
 const tcJumps = Array.from(document.querySelectorAll('.tc-jump'));
-const FILM_IDX = 9;
+const FILM_IDX = 10; // Slide 11 (0-based index 10)
 let cur = 0, scrollMode = false, wheelLock = 0;
 
 slides.forEach((_, i) => {
@@ -1457,7 +1521,7 @@ if (barSvg && tip) {
 }
 
 document.querySelectorAll('section.slide img').forEach(img => {
-  if (img.closest('.p10hw-slide') || img.closest('.p3-left') || img.src.endsWith('.svg')) return;
+  if (img.closest('.p10hw-slide') || img.closest('.p10ag-slide') || img.closest('.p3-left') || img.src.endsWith('.svg')) return;
   img.classList.add('zoomable');
   img.addEventListener('click', e => {
     e.stopPropagation();
@@ -1467,9 +1531,7 @@ document.querySelectorAll('section.slide img').forEach(img => {
   });
 });
 
-function closeLightbox() {
-  document.getElementById('imgLightbox').classList.remove('open');
-}
+function closeLightbox() { document.getElementById('imgLightbox').classList.remove('open'); }
 
 function playRovenAt(sec) {
   if (!rovenVideo || !rovenBox) return;
@@ -1481,10 +1543,7 @@ function playRovenAt(sec) {
     rovenVideo.play().catch(() => {});
   };
   if (rovenVideo.readyState >= 1) start();
-  else {
-    rovenVideo.addEventListener('loadedmetadata', start, { once: true });
-    rovenVideo.load();
-  }
+  else { rovenVideo.addEventListener('loadedmetadata', start, { once: true }); rovenVideo.load(); }
 }
 
 if (rovenVideo) {
@@ -1507,11 +1566,8 @@ if (rovenVideo) {
 function goToFilmAndPlay() {
   toggleGrid(false);
   closeLightbox();
-  if (scrollMode) {
-    slides[FILM_IDX].parentElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  } else {
-    show(FILM_IDX);
-  }
+  if (scrollMode) slides[FILM_IDX].parentElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  else show(FILM_IDX);
   setTimeout(() => playRovenAt(0), 220);
 }
 
@@ -1531,9 +1587,7 @@ function fitStage() {
 function show(idx) {
   const prev = cur;
   cur = (idx + slides.length) % slides.length;
-  if (prev === FILM_IDX && cur !== FILM_IDX && rovenVideo && !rovenVideo.paused) {
-    rovenVideo.pause();
-  }
+  if (prev === FILM_IDX && cur !== FILM_IDX && rovenVideo && !rovenVideo.paused) rovenVideo.pause();
   slides.forEach((s, i) => s.classList.toggle('active', i === cur));
   Array.from(dotsEl.children).forEach((d, i) => d.classList.toggle('active', i === cur));
   gridItems.forEach((g, i) => g.classList.toggle('cur', i === cur));
@@ -1554,12 +1608,8 @@ function toggleMode() {
   scrollMode = !scrollMode;
   document.body.classList.toggle('scroll-mode', scrollMode);
   modeBtn.textContent = scrollMode ? 'Slide View' : 'Scroll View';
-  if (scrollMode) {
-    slides.forEach(s => { const w = document.createElement('div'); w.className = 'slide-wrap'; stage.appendChild(w); w.appendChild(s); });
-  } else {
-    Array.from(stage.querySelectorAll('.slide-wrap')).forEach(w => { const s = w.querySelector('section.slide'); s.style.transform = ''; stage.appendChild(s); w.remove(); });
-    show(cur);
-  }
+  if (scrollMode) slides.forEach(s => { const w = document.createElement('div'); w.className = 'slide-wrap'; stage.appendChild(w); w.appendChild(s); });
+  else { Array.from(stage.querySelectorAll('.slide-wrap')).forEach(w => { const s = w.querySelector('section.slide'); s.style.transform = ''; stage.appendChild(s); w.remove(); }); show(cur); }
   fitStage();
 }
 
